@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tặng 888 Cửa Hàng CTV V — Cộng hưởng vì cộng đồng yếu thế | Siêu thị Vietwise</title>
+  <meta name="description" content="Nhân dịp sinh nhật 1 tuổi (08.08.2026), Siêu thị Vietwise tặng 888 cửa hàng Cộng tác viên (CTV V) cho cộng đồng yếu thế. Đăng ký nhận hỗ trợ - hoàn toàn miễn phí.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314245c'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='14' font-weight='bold' fill='%23f5a623' text-anchor='middle'%3E888%3C/text%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Meta Pixel — CHƯA GẮN. Khi có Pixel: thay YOUR_PIXEL_ID rồi bỏ comment. -->
+  <script>
+    /* !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','YOUR_PIXEL_ID');fbq('track','PageView'); */
+  </script>
+
+  <style>
+    :root{--primary:#ef6c1f;--primary-hover:#d4560f;--accent:#14245c;--accent-soft:#e6eaf5;--ink:#14245c;--bg-canvas:#fff;--bg-warm:#fff7e6;--bg-neutral:#f5f6f8;--text-primary:#25304f;--text-secondary:#5a6480;--text-muted:#8a90a8;--border:rgba(20,36,92,0.12);--star:#f5a623;--radius-sm:8px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--shadow-card:0 8px 30px rgba(20,36,92,.10);--transition:.2s ease;}
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg-canvas);color:var(--text-primary);overflow-x:hidden;line-height:1.65;font-size:16px;padding-bottom:64px}
+    img{max-width:100%;display:block}
+    a{color:inherit}
+    .reveal{opacity:0;transform:translateY(24px);transition:all .6s ease}
+    .reveal.active{opacity:1;transform:translateY(0)}
+    .container{max-width:760px;margin:0 auto}
+    .container-wide{max-width:1080px;margin:0 auto}
+    .section{padding:4.5rem 1.25rem}
+    .section.warm{background:var(--bg-warm)}
+    .section.neutral{background:var(--bg-neutral)}
+    .section-head{text-align:center;max-width:720px;margin:0 auto 2.5rem}
+    .section-title{font-size:clamp(1.6rem,4.5vw,2.4rem);font-weight:800;letter-spacing:-.02em;line-height:1.25;color:var(--ink)}
+    .section-title .hl{color:var(--primary)}
+    .section-sub{color:var(--text-secondary);font-size:1.08rem;margin-top:.75rem}
+
+    .btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--primary);color:#fff;border:none;padding:1rem 2rem;border-radius:var(--radius-pill);font-family:inherit;font-size:1.05rem;font-weight:700;cursor:pointer;text-decoration:none;line-height:1.2;box-shadow:0 6px 18px rgba(239,108,31,.28);transition:all var(--transition)}
+    .btn-primary:hover{background:var(--primary-hover);transform:translateY(-2px);box-shadow:0 10px 24px rgba(239,108,31,.34)}
+    .btn-primary.btn-lg{padding:1.15rem 2.4rem;font-size:1.15rem}
+
+    /* Header */
+    header{position:fixed;top:0;left:0;width:100%;z-index:999;background:#fff;padding:.6rem 0;transition:box-shadow var(--transition)}
+    header.scrolled{box-shadow:0 4px 20px rgba(0,0,0,.07)}
+    .header-container{max-width:1080px;margin:0 auto;padding:0 1.25rem;display:flex;align-items:center;justify-content:space-between}
+    .logo-img{height:40px;width:auto}
+    .nav-menu{display:flex;gap:.25rem}
+    .nav-link{padding:.5rem .85rem;border-radius:var(--radius-sm);color:var(--text-secondary);text-decoration:none;font-size:.92rem;font-weight:600;transition:all .2s}
+    .nav-link:hover{color:var(--primary);background:var(--bg-warm)}
+    .header-actions{display:flex;align-items:center;gap:.75rem}
+    .menu-toggle{display:none;width:40px;height:40px;border:none;background:none;color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
+    .mobile-nav{position:fixed;top:0;right:0;width:270px;max-width:85vw;height:100vh;background:#fff;box-shadow:-8px 0 30px rgba(0,0,0,.15);z-index:1101;transform:translateX(100%);transition:transform var(--transition);display:flex;flex-direction:column;padding:4.5rem 1.25rem 2rem}
+    .mobile-nav.open{transform:translateX(0)}
+    .mobile-nav .nav-link{padding:.9rem;font-size:1.02rem}
+    .mobile-nav .btn-primary{margin-top:1rem}
+    .mobile-nav-close{position:absolute;top:.9rem;right:.9rem;width:38px;height:38px;border:none;background:none;color:var(--ink);cursor:pointer}
+    .mobile-overlay{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:1100;opacity:0;pointer-events:none;transition:opacity .3s}
+    .mobile-overlay.open{opacity:1;pointer-events:auto}
+    @media(max-width:860px){.nav-menu{display:none}.menu-toggle{display:flex}.btn-header-cta{display:none}}
+
+    /* Hero */
+    .hero{padding:7.5rem 1.25rem 4rem;background:var(--bg-warm);text-align:center}
+    .hero-inner{max-width:760px;margin:0 auto}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:.55rem;background:#fff;color:var(--accent);border:2px solid var(--star);font-size:clamp(.98rem,2.7vw,1.2rem);font-weight:800;padding:.7rem 1.6rem;border-radius:var(--radius-pill);margin-bottom:1.5rem;box-shadow:0 5px 16px rgba(245,166,35,.25)}
+    .hero h1{font-size:clamp(2rem,6vw,3.25rem);font-weight:800;letter-spacing:-.025em;line-height:1.18;color:var(--ink)}
+    .hero h1 .hl{color:var(--primary)}
+    .hero-desc{font-size:1.15rem;color:var(--text-secondary);margin:1.25rem auto 1.75rem;max-width:640px}
+    .hero-cta-row{display:flex;flex-direction:column;align-items:center;gap:1rem}
+    .hero-trust{display:inline-flex;align-items:center;gap:.5rem;color:var(--text-muted);font-size:.95rem}
+    .hero-trust svg{color:var(--accent);flex-shrink:0}
+    .countdown{display:flex;gap:.6rem;justify-content:center;margin:1.75rem 0 .5rem;flex-wrap:wrap}
+    .cd-box{background:#fff;border:1px solid var(--border);border-radius:var(--radius-md);min-width:70px;padding:.65rem .5rem}
+    .cd-num{font-size:1.7rem;font-weight:800;color:var(--primary);line-height:1}
+    .cd-lbl{font-size:.66rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-top:.3rem}
+    .cd-note{color:var(--text-secondary);font-size:.9rem;font-weight:600}
+
+    /* Pain */
+    .pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+    @media(max-width:768px){.pain-grid{grid-template-columns:1fr}}
+    .pain-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-card)}
+    .pain-illus{height:130px;display:flex;align-items:center;justify-content:center}
+    .pain-illus svg{width:62px;height:62px}
+    .pain-body{padding:1.4rem 1.5rem 1.6rem}
+    .pain-card h3{font-size:1.12rem;font-weight:700;margin-bottom:.35rem;color:var(--ink)}
+    .pain-card p{color:var(--text-secondary);font-size:.98rem}
+
+    /* Solution / lead */
+    .lead{font-size:1.15rem;color:var(--text-secondary);text-align:center}
+
+    /* Benefits check-list */
+    .check-list{list-style:none;display:flex;flex-direction:column;gap:.95rem;max-width:640px;margin:0 auto}
+    .check-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:1.05rem}
+    .check-list li b{color:var(--ink)}
+    .check-tick{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:2px}
+    .sub-note{text-align:center;color:var(--text-muted);font-size:.9rem;margin-top:1.25rem}
+
+    /* Stats */
+    .stats-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:900px;margin:0 auto}
+    @media(max-width:640px){.stats-strip{grid-template-columns:repeat(2,1fr)}}
+    .stat-item{text-align:center;padding:1.25rem .5rem;background:#fff;border:1px solid var(--border);border-radius:var(--radius-md)}
+    .stat-num{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;color:var(--primary);line-height:1}
+    .stat-label{font-size:.85rem;color:var(--text-secondary);margin-top:.4rem}
+
+    /* Offer card */
+    .offer-card{background:#fff;border:2px solid var(--primary);border-radius:var(--radius-lg);padding:2.25rem 1.75rem;box-shadow:var(--shadow-card);max-width:680px;margin:0 auto;text-align:center}
+    .offer-card h3{font-size:1.35rem;font-weight:800;color:var(--ink);margin-bottom:1.25rem}
+    .offer-card .check-list{text-align:left;margin-bottom:1.5rem}
+    .offer-price-lead{color:var(--text-muted);font-size:.95rem}
+    .offer-price-new{font-size:clamp(2rem,6vw,2.75rem);font-weight:800;color:var(--primary);line-height:1.1;margin:.25rem 0 1.25rem}
+
+    /* Guarantee */
+    .guarantee-block{background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);padding:2.25rem 1.75rem;box-shadow:var(--shadow-card);text-align:center;max-width:680px;margin:0 auto}
+    .guarantee-seal{width:80px;height:80px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem}
+    .guarantee-block h3{font-size:1.3rem;font-weight:800;color:var(--ink);margin-bottom:.6rem}
+    .guarantee-block p{color:var(--text-secondary)}
+
+    /* Accordion */
+    .accordion{background:#fff;border:1px solid var(--border);border-radius:var(--radius-md);margin-bottom:.85rem;overflow:hidden;max-width:760px;margin-left:auto;margin-right:auto}
+    .accordion-head{width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:none;border:none;padding:1.15rem 1.25rem;font-family:inherit;font-size:1.02rem;font-weight:700;color:var(--ink);cursor:pointer;text-align:left}
+    .accordion-chevron{flex-shrink:0;transition:transform var(--transition);color:var(--text-muted)}
+    .accordion.open .accordion-chevron{transform:rotate(180deg)}
+    .accordion-body{display:none;padding:0 1.25rem 1.25rem;color:var(--text-secondary)}
+    .accordion.open .accordion-body{display:block}
+
+    /* Form */
+    .form-wrapper{max-width:600px;margin:2rem auto 0}
+    .form-container{background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow-card);padding:2rem}
+    .form-title h3{font-size:1.3rem;font-weight:800;text-align:center;color:var(--ink);margin-bottom:.35rem}
+    .form-title p{color:var(--text-muted);text-align:center;margin-bottom:1.5rem;font-size:.92rem}
+    .form-group{margin-bottom:1.05rem}
+    .form-group label{display:block;font-weight:600;margin-bottom:.4rem;font-size:.9rem;color:var(--ink)}
+    .form-group input,.form-group select,.form-group textarea{width:100%;padding:.8rem 1rem;background:#fff;color:var(--ink);border:1.5px solid var(--border);border-radius:var(--radius-sm);font-family:inherit;font-size:1rem;transition:border var(--transition)}
+    .form-group textarea{min-height:78px;resize:vertical}
+    .form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--primary)}
+    .form-group input.error,.form-group select.error{border-color:#e53935}
+    .form-error{display:none;color:#e53935;font-size:.8rem;margin-top:.3rem}
+    .form-group.has-error .form-error{display:block}
+    .form-check{display:flex;gap:.6rem;align-items:flex-start;margin-bottom:1.25rem}
+    .form-check input{width:18px;height:18px;margin-top:.15rem;flex-shrink:0;accent-color:var(--primary)}
+    .form-check label{font-size:.84rem;color:var(--text-secondary);font-weight:400}
+    .form-check a{color:var(--primary)}
+    .form-check.has-error label{color:#e53935}
+    .hp-field{position:absolute;left:-9999px;opacity:0;pointer-events:none}
+    .form-submit{width:100%;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--primary);color:#fff;border:none;padding:1rem 1.5rem;border-radius:var(--radius-pill);font-family:inherit;font-weight:700;font-size:1.05rem;cursor:pointer;transition:all var(--transition);box-shadow:0 6px 18px rgba(239,108,31,.28)}
+    .form-submit:hover{background:var(--primary-hover);transform:translateY(-2px)}
+    .form-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
+    .form-submit .spinner{display:none}
+    .form-submit.loading .btn-text{display:none}
+    .form-submit.loading .spinner{display:block;animation:spin 1s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .form-fields.hidden{display:none}
+    .form-thanks{display:none;text-align:center;padding:1.5rem 0}
+    .form-thanks.active{display:block}
+    .form-thanks h3{color:var(--ink);margin-bottom:.5rem}
+    .confirmed-icon{width:66px;height:66px;margin:0 auto 1rem;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center}
+
+    /* Sponsors — logo đồng nhất kích thước */
+    .sponsors{text-align:center}
+    .sponsors > p{color:var(--text-secondary);font-size:1rem;margin-bottom:1.5rem;font-weight:600}
+    .sponsor-logos{display:flex;gap:1.5rem;justify-content:center;align-items:stretch;flex-wrap:wrap}
+    .sponsor-item{width:150px;height:120px;background:#fff;border:1px solid var(--border);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;padding:14px}
+    .sponsor-item img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+    .sponsor-item.sp-tdsv{padding:5px}
+    .sponsor-names{margin-top:1.25rem;color:var(--text-secondary);font-size:.92rem}
+
+    footer{background:#fff;padding:2.5rem 1.25rem;text-align:center;border-top:1px solid var(--border)}
+    .footer-logo{height:46px;width:auto;margin:0 auto .5rem}
+    .footer-slogan{color:var(--primary);font-weight:700;font-size:.85rem;margin-bottom:1rem}
+    .footer-links{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-bottom:1rem}
+    .footer-links a{color:var(--text-secondary);text-decoration:none;font-size:.9rem}
+    .footer-links a:hover{color:var(--primary)}
+    .footer-copy{color:var(--text-muted);font-size:.82rem}
+
+    /* Sticky CTA */
+    .sticky-cta{position:fixed;bottom:0;left:0;right:0;z-index:1000;background:#fff;box-shadow:0 -2px 14px rgba(0,0,0,.1);border-top:3px solid var(--star)}
+    .sticky-cta-inner{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1.25rem}
+    .sticky-cta-text{font-weight:700;color:var(--ink);font-size:.98rem}
+    .sticky-cta-text span{color:var(--primary)}
+    @media(max-width:520px){.sticky-cta-text{display:none}.sticky-cta .btn-primary{width:100%}}
+  </style>
+</head>
+<body>
+  <header id="header">
+    <div class="header-container">
+      <a href="#" aria-label="Siêu thị Vietwise"><img src="assets/logo-vietwise.png" alt="Siêu thị Vietwise" class="logo-img"></a>
+      <nav class="nav-menu" aria-label="Menu chính">
+        <a href="#loi-ich" class="nav-link">Lợi ích</a>
+        <a href="#hanh-trinh" class="nav-link">Hành trình</a>
+        <a href="#cau-hoi" class="nav-link">Hỏi đáp</a>
+        <a href="#form" class="nav-link">Đăng ký</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#form" class="btn-primary btn-header-cta">Đăng ký ngay</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <aside class="mobile-nav" id="mobileNav" aria-label="Menu di động">
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Đóng menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <a href="#loi-ich" class="nav-link">Lợi ích</a>
+    <a href="#hanh-trinh" class="nav-link">Hành trình</a>
+    <a href="#cau-hoi" class="nav-link">Hỏi đáp</a>
+    <a href="#form" class="nav-link">Đăng ký</a>
+    <a href="#form" class="btn-primary">Đăng ký ngay</a>
+  </aside>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-eyebrow reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="var(--star)" stroke="none" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg> Sinh nhật 1 tuổi Siêu thị Vietwise · 08.08.2026</span>
+      <h1 class="reveal">Tặng <span class="hl">888 Cửa hàng CTV V</span><br><span style="white-space:nowrap">cho cộng đồng yếu thế</span></h1>
+      <p class="hero-desc reveal">Một sự hỗ trợ thiết thực và nhân văn: giúp người yếu thế có nguồn thu nhập ổn định ngay tại nhà qua mô hình kinh doanh tinh gọn của siêu thị. Hoàn toàn miễn phí.</p>
+      <div class="countdown reveal" id="countdown" aria-label="Đếm ngược tới 08.08.2026">
+        <div class="cd-box"><div class="cd-num" id="cdDays">0</div><div class="cd-lbl">Ngày</div></div>
+        <div class="cd-box"><div class="cd-num" id="cdHours">0</div><div class="cd-lbl">Giờ</div></div>
+        <div class="cd-box"><div class="cd-num" id="cdMins">0</div><div class="cd-lbl">Phút</div></div>
+        <div class="cd-box"><div class="cd-num" id="cdSecs">0</div><div class="cd-lbl">Giây</div></div>
+      </div>
+      <p class="cd-note reveal">Số lượng có hạn: chỉ 888 suất</p>
+      <div class="hero-cta-row reveal" style="margin-top:1.5rem">
+        <a href="#form" class="btn-primary btn-lg">Đăng ký nhận hỗ trợ</a>
+        <span class="hero-trust"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V5z"/><path d="m9 12 2 2 4-4"/></svg> Miễn phí 100% · Có đơn vị bảo trợ đồng hành</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VẤN ĐỀ -->
+  <section class="section">
+    <div class="section-head reveal">
+      <h2 class="section-title">Khi tìm một công việc phù hợp <span class="hl" style="white-space:nowrap">là điều không dễ</span></h2>
+      <p class="section-sub">Nhiều người quanh ta vẫn đang loay hoay với bài toán sinh kế mỗi ngày.</p>
+    </div>
+    <div class="container-wide">
+      <div class="pain-grid">
+        <div class="pain-card reveal">
+          <div class="pain-illus" style="background:#fff3ea;color:var(--primary)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="1.7"/><path d="M11 5.7V13h5.2l2.6 5.4"/><circle cx="11" cy="16" r="5.2"/><path d="M16.2 13H11"/></svg></div>
+          <div class="pain-body"><h3>Người khuyết tật</h3><p>Gặp nhiều rào cản khi tìm kiếm việc làm phù hợp với sức khỏe.</p></div>
+        </div>
+        <div class="pain-card reveal">
+          <div class="pain-illus" style="background:#e6eaf5;color:var(--accent)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="6" r="2.6"/><path d="M3.5 20v-1a4.5 4.5 0 0 1 9 0v1"/><circle cx="17" cy="10" r="2"/><path d="M13.8 20v-.6a3.2 3.2 0 0 1 6.4 0V20"/></svg></div>
+          <div class="pain-body"><h3>Gia đình có con tự kỷ</h3><p>Cần một công việc linh hoạt tại nhà để vừa chăm con vừa có thu nhập.</p></div>
+        </div>
+        <div class="pain-card reveal">
+          <div class="pain-illus" style="background:#fff7e6;color:#b8830f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5"/><path d="M3 12.5h18"/><path d="M12 12v1.5"/></svg></div>
+          <div class="pain-body"><h3>Người thất nghiệp từ 45 tuổi</h3><p>Khó tìm lại việc làm ổn định sau tuổi trung niên.</p></div>
+        </div>
+        <div class="pain-card reveal">
+          <div class="pain-illus" style="background:#fdeede;color:var(--primary)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="4.5" r="2"/><path d="M10 6.5v6M10 9.3l3.4 1.7M10 12.5l-1.8 8M10 12.5l1.8 8M15.5 9v11"/></svg></div>
+          <div class="pain-body"><h3>Người cao tuổi từ 65 tuổi</h3><p>Mong muốn được lao động nhẹ nhàng, thấy mình vẫn hữu ích.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GIẢI PHÁP -->
+  <section class="section warm">
+    <div class="section-head reveal">
+      <h2 class="section-title">Giải pháp: một <span class="hl">"cửa hàng online"</span> ngay tại nhà</h2>
+    </div>
+    <div class="container">
+      <p class="lead reveal">Chương trình trao tặng 888 Cửa hàng Cộng tác viên (CTV V) - mô hình kinh doanh tinh gọn trên nền tảng thương mại điện tử. Không cần vốn, không lo kho bãi, ai cũng có thể bắt đầu và tự chủ kinh tế thông qua tiêu dùng xanh.</p>
+    </div>
+  </section>
+
+  <!-- LỢI ÍCH -->
+  <section class="section" id="loi-ich">
+    <div class="section-head reveal">
+      <h2 class="section-title">Bạn nhận được <span class="hl">quyền lợi &amp; đào tạo</span></h2>
+    </div>
+    <div class="container">
+      <ul class="check-list reveal">
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Tặng tài khoản <b>Affiliate chiết khấu lên đến 10%</b>.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Sở hữu <b>"Cửa hàng online"</b> kinh doanh tinh gọn ngay tại nhà.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Tạo <b>nguồn thu nhập ổn định, bền vững</b> trên nền tảng TMĐT.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Khóa học miễn phí: <b>Livestream &amp; Bán hàng</b> thực chiến.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Khóa học miễn phí: <b>Quản lý tài chính cá nhân</b>.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Khóa học miễn phí: <b>Năng lực AI cơ bản</b> ứng dụng vào kinh doanh.</span></li>
+      </ul>
+      <p class="sub-note">Các khóa học được cung cấp trên nền tảng web của Viện.</p>
+    </div>
+  </section>
+
+  <!-- BẰNG CHỨNG -->
+  <section class="section neutral" id="hanh-trinh">
+    <div class="section-head reveal">
+      <h2 class="section-title">Hành trình <span class="hl">một năm phụng sự</span></h2>
+      <p class="section-sub">Những con số thật từ một năm đồng hành cùng cộng đồng.</p>
+    </div>
+    <div class="container-wide">
+      <div class="stats-strip reveal">
+        <div class="stat-item"><div class="stat-num">18</div><div class="stat-label">Đối tác nông nghiệp</div></div>
+        <div class="stat-item"><div class="stat-num">22.237</div><div class="stat-label">Sản phẩm</div></div>
+        <div class="stat-item"><div class="stat-num">392</div><div class="stat-label">Người bán hàng (CTV)</div></div>
+        <div class="stat-item"><div class="stat-num">8.379</div><div class="stat-label">Đơn hàng trên 60 tỉnh thành</div></div>
+        <div class="stat-item"><div class="stat-num">86+</div><div class="stat-label">Người yếu thế khởi nghiệp</div></div>
+        <div class="stat-item"><div class="stat-num">5.284 L</div><div class="stat-label">Hóa chất được thay thế</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHÀO HÀNG -->
+  <section class="section">
+    <div class="section-head reveal">
+      <h2 class="section-title">Trọn bộ hỗ trợ khởi nghiệp <span class="hl">bạn nhận được</span></h2>
+    </div>
+    <div class="offer-card reveal">
+      <h3>Gói Cửa hàng CTV V bao gồm</h3>
+      <ul class="check-list">
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>01 <b>Cửa hàng online CTV V</b> kinh doanh tại nhà.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Tài khoản <b>Affiliate chiết khấu đến 10%</b>.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>03 <b>khóa học miễn phí</b> (Livestream &amp; bán hàng, tài chính cá nhân, AI cơ bản).</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Được <b>đội ngũ Vietwise đồng hành, hướng dẫn</b> xuyên suốt.</span></li>
+      </ul>
+      <p class="offer-price-lead">Dành tặng cộng đồng yếu thế - chi phí tham gia:</p>
+      <div class="offer-price-new">MIỄN PHÍ</div>
+      <a href="#form" class="btn-primary btn-lg">Đăng ký nhận ngay</a>
+    </div>
+  </section>
+
+  <!-- CAM KẾT -->
+  <section class="section warm">
+    <div class="guarantee-block reveal">
+      <div class="guarantee-seal"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V5z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <h3>Cam kết đồng hành, không mất phí</h3>
+      <p>Chương trình hoàn toàn miễn phí, không yêu cầu vốn hay kho bãi. Bạn được hỗ trợ và đào tạo xuyên suốt theo tinh thần "Kinh doanh là phụng sự".</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="cau-hoi">
+    <div class="section-head reveal">
+      <h2 class="section-title">Câu hỏi <span class="hl">thường gặp</span></h2>
+    </div>
+    <div class="reveal">
+      <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Chương trình có mất phí không?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Hoàn toàn miễn phí. Đây là hoạt động hỗ trợ cộng đồng yếu thế, không phát sinh nghĩa vụ tài chính khi đăng ký.</p></div></div>
+      <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Ai đủ điều kiện đăng ký?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Người khuyết tật; gia đình có con tự kỷ hoặc đang nuôi trẻ mồ côi; người thất nghiệp từ 45 tuổi trở lên; người cao tuổi từ 65 tuổi trở lên có nhu cầu lao động nhẹ nhàng.</p></div></div>
+      <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Tôi nhận được những gì?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Một cửa hàng online, tài khoản Affiliate chiết khấu đến 10%, và 03 khóa học miễn phí (Livestream &amp; bán hàng, quản lý tài chính cá nhân, năng lực AI cơ bản) trên nền tảng web của Viện.</p></div></div>
+      <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Tôi cần chuẩn bị giấy tờ gì?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Ở bước điền form bạn chưa cần giấy tờ gì. Sau khi liên hệ, nhân viên Vietwise sẽ hướng dẫn hồ sơ cụ thể (giấy tờ tùy thân và giấy tờ chứng minh thuộc nhóm đối tượng).</p></div></div>
+      <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Đăng ký ở đâu và số lượng có hạn không?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Bạn đăng ký ngay tại form bên dưới, hoặc qua website chính thức và fanpage của Vietwise. Chương trình nhân dịp sinh nhật 1 tuổi (08.08.2026) với số lượng giới hạn 888 suất.</p></div></div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section class="section neutral" id="form">
+    <div class="section-head reveal">
+      <h2 class="section-title">Đăng ký nhận <span class="hl">Cửa hàng CTV V</span></h2>
+      <p class="section-sub">Nếu bạn hoặc người thân thuộc diện đối tượng trên, để lại thông tin để được hướng dẫn.</p>
+    </div>
+    <div class="form-wrapper reveal">
+      <div class="form-container">
+        <div class="form-title"><h3>Thông tin đăng ký</h3><p>Các trường có dấu * là bắt buộc.</p></div>
+        <form id="regForm" class="form-fields" novalidate>
+          <div class="hp-field" aria-hidden="true"><label for="website">Website</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+          <div class="form-group"><label for="fullname">Họ và tên *</label><input type="text" id="fullname" name="fullname" placeholder="VD: Nguyễn Văn A" required><div class="form-error">Vui lòng nhập họ tên</div></div>
+          <div class="form-group"><label for="phone">Số điện thoại *</label><input type="tel" id="phone" name="phone" placeholder="VD: 0901234567" required inputmode="tel"><div class="form-error">Vui lòng nhập số điện thoại hợp lệ</div></div>
+          <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="VD: email@gmail.com (nếu có)" inputmode="email"><div class="form-error">Email không hợp lệ</div></div>
+          <div class="form-group"><label for="province">Tỉnh/Thành phố *</label>
+            <select id="province" name="province" required>
+              <option value="">-- Chọn tỉnh/thành --</option>
+              <option>TP Hồ Chí Minh</option><option>Hà Nội</option><option>Đà Nẵng</option><option>Cần Thơ</option><option>Bình Dương</option><option>Đồng Nai</option><option value="Khác">Tỉnh/thành khác</option>
+            </select><div class="form-error">Vui lòng chọn tỉnh/thành</div></div>
+          <div class="form-group"><label for="doituong">Bạn thuộc nhóm đối tượng nào? *</label>
+            <select id="doituong" name="doituong" required>
+              <option value="">-- Chọn nhóm đối tượng --</option>
+              <option value="Người khuyết tật">Người khuyết tật</option>
+              <option value="Gia đình có con tự kỷ / nuôi trẻ mồ côi">Gia đình có con tự kỷ / nuôi trẻ mồ côi</option>
+              <option value="Người thất nghiệp từ 45 tuổi">Người thất nghiệp từ 45 tuổi trở lên</option>
+              <option value="Người cao tuổi từ 65 tuổi">Người cao tuổi từ 65 tuổi trở lên</option>
+              <option value="Khác">Khác</option>
+            </select><div class="form-error">Vui lòng chọn nhóm đối tượng</div></div>
+          <div class="form-group"><label for="note">Hoàn cảnh / nhu cầu hỗ trợ</label><textarea id="note" name="note" placeholder="Chia sẻ ngắn gọn hoàn cảnh của bạn (không bắt buộc)"></textarea></div>
+          <div class="form-check" id="agreeGroup"><input type="checkbox" id="agree" name="agree" required><label for="agree">Tôi đồng ý cung cấp thông tin để Siêu thị Vietwise liên hệ, hướng dẫn đăng ký và đồng ý với <a href="chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>. *</label></div>
+          <button type="submit" class="form-submit" id="submitBtn">
+            <svg class="spinner" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
+            <span class="btn-text">Gửi đăng ký</span>
+          </button>
+        </form>
+        <div class="form-thanks" id="formThanks">
+          <div class="confirmed-icon"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <h3>Cảm ơn bạn đã đăng ký!</h3>
+          <p style="color:var(--text-secondary)">Siêu thị Vietwise sẽ liên hệ hướng dẫn hồ sơ qua số điện thoại bạn cung cấp. Bạn cũng có thể theo dõi website và fanpage Vietwise để cập nhật.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPONSORS -->
+  <section class="section">
+    <div class="sponsors reveal">
+      <p>Chương trình nhận sự bảo trợ và đồng hành của:</p>
+      <div class="sponsor-logos">
+        <div class="sponsor-item"><img src="assets/logo-vaspd.jpg" alt="Hội Bảo trợ Người khuyết tật Việt Nam (VASPD)"></div>
+        <div class="sponsor-item sp-tdsv"><img src="assets/logo-tdsv.jpg" alt="Viện Khoa học Phát triển Tài năng Việt Nam (TDSV)"></div>
+      </div>
+      <p class="sponsor-names">Hội Bảo trợ Người khuyết tật Việt Nam &nbsp;·&nbsp; Viện Khoa học Phát triển Tài năng Việt Nam</p>
+    </div>
+  </section>
+
+  <footer>
+    <img src="assets/logo-vietwise.png" alt="Siêu thị Vietwise" class="footer-logo">
+    <p class="footer-slogan">KINH DOANH LÀ PHỤNG SỰ</p>
+    <div class="footer-links">
+      <a href="chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>
+      <a href="dieu-khoan-su-dung.html" target="_blank" rel="noopener">Điều khoản dịch vụ</a>
+      <a href="mailto:sieuthivw@gmail.com">sieuthivw@gmail.com</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 Siêu thị Vietwise. Bảo lưu mọi quyền.</p>
+  </footer>
+
+  <div class="sticky-cta">
+    <div class="sticky-cta-inner">
+      <span class="sticky-cta-text">Tặng <span>888 Cửa hàng CTV V</span> - Miễn phí</span>
+      <a href="#form" class="btn-primary">Đăng ký ngay</a>
+    </div>
+  </div>
+
+  <script>
+    var header=document.getElementById('header');
+    window.addEventListener('scroll',function(){header.classList.toggle('scrolled',window.scrollY>30);});
+
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('active');});},{threshold:.08,rootMargin:'0px 0px -60px 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});
+
+    var menuToggle=document.getElementById('menuToggle'),mobileNav=document.getElementById('mobileNav'),mobileOverlay=document.getElementById('mobileOverlay'),mobileNavClose=document.getElementById('mobileNavClose');
+    function openMenu(){mobileNav.classList.add('open');mobileOverlay.classList.add('open');document.body.style.overflow='hidden';}
+    function closeMenu(){mobileNav.classList.remove('open');mobileOverlay.classList.remove('open');document.body.style.overflow='';}
+    menuToggle.addEventListener('click',openMenu);mobileNavClose.addEventListener('click',closeMenu);mobileOverlay.addEventListener('click',closeMenu);
+    mobileNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu);});
+
+    document.querySelectorAll('.accordion-head').forEach(function(h){h.addEventListener('click',function(){var ac=h.closest('.accordion');var open=ac.classList.toggle('open');h.setAttribute('aria-expanded',open?'true':'false');});});
+
+    document.querySelectorAll('a[href^="#"]').forEach(function(l){l.addEventListener('click',function(e){var href=this.getAttribute('href');if(href==='#')return;var t=document.querySelector(href);if(t){e.preventDefault();var y=t.getBoundingClientRect().top+window.pageYOffset-64;window.scrollTo({top:y,behavior:'smooth'});}});});
+
+    // Form
+    var regForm=document.getElementById('regForm'),submitBtn=document.getElementById('submitBtn'),agreeGroup=document.getElementById('agreeGroup');
+    function generateCode(){var ch='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';var a=new Uint8Array(32);window.crypto.getRandomValues(a);var c='';for(var i=0;i<32;i++)c+=ch[a[i]%ch.length];return c;}
+    function validateField(i){var g=i.closest('.form-group');if(!g)return true;var ok=true;var v=(i.value||'').trim();if(i.required&&!v)ok=false;else if(i.type==='email'&&v)ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/i.test(v);else if(i.type==='tel'&&v)ok=/^(0[0-9]{9}|\+84[0-9]{9})$/.test(v);if(ok){g.classList.remove('has-error');i.classList.remove('error');}else{g.classList.add('has-error');i.classList.add('error');}return ok;}
+    regForm.querySelectorAll('input[required],select[required]').forEach(function(i){if(i.type==='checkbox')return;i.addEventListener('blur',function(){validateField(this);});i.addEventListener('change',function(){if(this.classList.contains('error'))validateField(this);});});
+
+    var WEBHOOK_URL='https://script.google.com/macros/s/AKfycbw8_tkUjJQrxUH2Z-NPxpqCaNmeb8jAHFFJbx_qNR7wQrccbx5Hf9zTBhwHT0T5lgc/exec';
+    var GAS_SECRET='3l9GkaY1G055hEGBMzsy40uJjuJpFiQW';
+
+    regForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(submitBtn.disabled)return;
+      if(document.getElementById('website').value)return;
+      var ok=true;
+      regForm.querySelectorAll('input[required],select[required]').forEach(function(i){if(i.type==='checkbox')return;if(!validateField(i))ok=false;});
+      var em=document.getElementById('email');if(em.value.trim()&&!validateField(em))ok=false;
+      var agree=document.getElementById('agree');if(!agree.checked){agreeGroup.classList.add('has-error');ok=false;}else{agreeGroup.classList.remove('has-error');}
+      if(!ok)return;
+      submitBtn.classList.add('loading');submitBtn.disabled=true;
+      var q=new URLSearchParams(window.location.search);
+      var payload={event:'lead',secret:GAS_SECRET,fullname:document.getElementById('fullname').value.trim(),phone:document.getElementById('phone').value.trim(),email:document.getElementById('email').value.trim(),province:document.getElementById('province').value,doituong:document.getElementById('doituong').value,note:document.getElementById('note').value.trim(),agree:agree.checked,code:generateCode(),timestamp:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',utm_term:q.get('utm_term')||'',ref:q.get('ref')||'',fbclid:q.get('fbclid')||'',gclid:q.get('gclid')||'',ttclid:q.get('ttclid')||'',msclkid:q.get('msclkid')||''};
+      fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)})
+        .then(function(r){submitBtn.classList.remove('loading');if(r.ok){var eid='lead_'+Date.now()+'_'+Math.random().toString(36).substr(2,9);if(typeof fbq!=='undefined')fbq('track','Lead',{content_name:document.title},{eventID:eid});regForm.classList.add('hidden');document.getElementById('formThanks').classList.add('active');document.querySelector('#form .form-title').style.display='none';}else{submitBtn.disabled=false;alert('Gửi đăng ký thất bại. Vui lòng thử lại nhé!');}})
+        .catch(function(err){submitBtn.classList.remove('loading');submitBtn.disabled=false;alert('Lỗi kết nối. Vui lòng thử lại nhé!');console.error(err);});
+    });
+  </script>
+
+  <script>
+    (function(){
+      var target=new Date('2026-08-08T00:00:00+07:00').getTime();
+      var d=document.getElementById('cdDays'),h=document.getElementById('cdHours'),m=document.getElementById('cdMins'),s=document.getElementById('cdSecs');
+      if(!d)return;
+      function tick(){var diff=target-Date.now();if(diff<0)diff=0;d.textContent=Math.floor(diff/86400000);h.textContent=Math.floor(diff%86400000/3600000);m.textContent=Math.floor(diff%3600000/60000);s.textContent=Math.floor(diff%60000/1000);}
+      tick();setInterval(tick,1000);
+    })();
+  </script>
+</body>
+</html>
