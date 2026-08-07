@@ -153,12 +153,15 @@
 
     /* Sponsors — logo đồng nhất kích thước */
     .sponsors{text-align:center}
-    .sponsors > p{color:var(--text-secondary);font-size:1rem;margin-bottom:1.5rem;font-weight:600}
-    .sponsor-logos{display:flex;gap:1.5rem;justify-content:center;align-items:stretch;flex-wrap:wrap}
-    .sponsor-item{width:150px;height:120px;background:#fff;border:1px solid var(--border);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;padding:14px}
-    .sponsor-item img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
-    .sponsor-item.sp-tdsv{padding:5px}
-    .sponsor-names{margin-top:1.25rem;color:var(--text-secondary);font-size:.92rem}
+    .sponsors > p{color:var(--text-secondary);font-size:1rem;margin-bottom:1.75rem;font-weight:600}
+    .sponsor-grid{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;max-width:840px;margin:0 auto}
+    .sponsor-card{display:flex;flex-direction:column;align-items:center;gap:.85rem;width:210px;text-decoration:none}
+    .sponsor-logo-box{width:150px;height:120px;background:#fff;border:1px solid var(--border);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;padding:14px;transition:box-shadow var(--transition),transform var(--transition)}
+    .sponsor-logo-box img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+    .sponsor-logo-box.sp-tdsv{padding:6px}
+    a.sponsor-card:hover .sponsor-logo-box{box-shadow:var(--shadow-card);transform:translateY(-2px)}
+    .sponsor-name{color:var(--text-primary);font-size:.92rem;font-weight:600;line-height:1.35;text-align:center;max-width:180px}
+    a.sponsor-card .sponsor-name{color:var(--primary)}
 
     footer{background:#fff;padding:2.5rem 1.25rem;text-align:center;border-top:1px solid var(--border)}
     .footer-logo{height:46px;width:auto;margin:0 auto .5rem}
@@ -391,11 +394,20 @@
   <section class="section">
     <div class="sponsors reveal">
       <p>Chương trình nhận sự bảo trợ và đồng hành của:</p>
-      <div class="sponsor-logos">
-        <div class="sponsor-item"><img src="assets/logo-vaspd.jpg" alt="Hội Bảo trợ Người khuyết tật Việt Nam (VASPD)"></div>
-        <div class="sponsor-item sp-tdsv"><img src="assets/logo-tdsv.jpg" alt="Viện Khoa học Phát triển Tài năng Việt Nam (TDSV)"></div>
+      <div class="sponsor-grid">
+        <div class="sponsor-card">
+          <div class="sponsor-logo-box"><img src="assets/logo-vaspd.jpg" alt="Hội Bảo trợ Người khuyết tật Việt Nam"></div>
+          <p class="sponsor-name">Hội Bảo trợ Người khuyết tật Việt Nam</p>
+        </div>
+        <div class="sponsor-card">
+          <div class="sponsor-logo-box sp-tdsv"><img src="assets/logo-tdsv.jpg" alt="Viện Khoa học Phát triển Tài năng Việt Nam"></div>
+          <p class="sponsor-name">Viện Khoa học Phát triển Tài năng Việt Nam</p>
+        </div>
+        <a class="sponsor-card" href="https://iehrm.edu.vn/" target="_blank" rel="noopener">
+          <div class="sponsor-logo-box"><img src="assets/logo-iehrm.jpg" alt="Viện Giáo dục và Quản trị Nhân lực (IEHRM)"></div>
+          <p class="sponsor-name">Viện Giáo dục và Quản trị Nhân lực</p>
+        </a>
       </div>
-      <p class="sponsor-names">Hội Bảo trợ Người khuyết tật Việt Nam &nbsp;·&nbsp; Viện Khoa học Phát triển Tài năng Việt Nam</p>
     </div>
   </section>
 
