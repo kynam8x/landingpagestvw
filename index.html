@@ -138,6 +138,13 @@
     .form-check a{color:var(--primary)}
     .form-check.has-error label{color:#e53935}
     .hp-field{position:absolute;left:-9999px;opacity:0;pointer-events:none}
+    .sponsor-block{border:2px solid var(--accent);background:var(--accent-soft);border-radius:var(--radius-md);padding:1.15rem 1.25rem;margin-bottom:1.25rem}
+    .sponsor-block-head{display:flex;gap:.65rem;align-items:flex-start}
+    .sponsor-block-head input{width:19px;height:19px;margin-top:.2rem;flex-shrink:0;accent-color:var(--accent)}
+    .sponsor-block-head label{cursor:pointer}
+    .sponsor-block-head strong{display:block;color:var(--ink);font-size:.98rem;margin-bottom:.3rem}
+    .sponsor-block-desc{display:block;color:var(--text-secondary);font-size:.86rem;line-height:1.5}
+    .sponsor-commit{margin:1rem 0 0;padding-top:1rem;border-top:1px solid rgba(20,36,92,.15)}
     .form-submit{width:100%;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--primary);color:#fff;border:none;padding:1rem 1.5rem;border-radius:var(--radius-pill);font-family:inherit;font-weight:700;font-size:1.05rem;cursor:pointer;transition:all var(--transition);box-shadow:0 6px 18px rgba(239,108,31,.28)}
     .form-submit:hover{background:var(--primary-hover);transform:translateY(-2px)}
     .form-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
@@ -372,11 +379,29 @@
               <option value="Gia đình có con tự kỷ / nuôi trẻ mồ côi">Gia đình có con tự kỷ / nuôi trẻ mồ côi</option>
               <option value="Người thất nghiệp từ 45 tuổi">Người thất nghiệp từ 45 tuổi trở lên</option>
               <option value="Người cao tuổi từ 65 tuổi">Người cao tuổi từ 65 tuổi trở lên</option>
-              <option value="Dịch chuyển ngân sách tiêu dùng 2,500,000 đ/tháng">Dịch chuyển ngân sách tiêu dùng 2,500,000 đ/tháng</option>
-              <option value="Dịch chuyển ngân sách tiêu dùng 5,000,000 đ/tháng">Dịch chuyển ngân sách tiêu dùng 5,000,000 đ/tháng</option>
               <option value="Khác">Khác</option>
             </select><div class="form-error">Vui lòng chọn nhóm đối tượng</div></div>
           <div class="form-group"><label for="note">Hoàn cảnh / nhu cầu hỗ trợ</label><textarea id="note" name="note" placeholder="Chia sẻ ngắn gọn hoàn cảnh của bạn (không bắt buộc)"></textarea></div>
+
+          <div class="sponsor-block">
+            <div class="sponsor-block-head">
+              <input type="checkbox" id="wantSponsor" name="wantSponsor">
+              <label for="wantSponsor">
+                <strong>Tôi/gia đình tôi sẵn sàng trở thành Người Bảo Trợ Sinh Kế</strong>
+                <span class="sponsor-block-desc">Cam kết dịch chuyển ngân sách tiêu dùng hàng tháng qua Vietwise - nhận học bổng khóa "Làm Bố Mẹ Thời AI 5.0" và đồng hành cùng một người khuyết tật cụ thể đang khởi nghiệp cùng Vietwise.</span>
+              </label>
+            </div>
+            <div class="form-group sponsor-commit" id="sponsorCommitGroup" style="display:none">
+              <label for="mucCamKet">Mức cam kết hàng tháng *</label>
+              <select id="mucCamKet" name="mucCamKet">
+                <option value="">-- Chọn mức cam kết --</option>
+                <option value="2500000">2.500.000 đ/tháng</option>
+                <option value="5000000">5.000.000 đ/tháng</option>
+              </select>
+              <div class="form-error">Vui lòng chọn mức cam kết</div>
+            </div>
+          </div>
+
           <div class="form-check" id="agreeGroup"><input type="checkbox" id="agree" name="agree" required><label for="agree">Tôi đồng ý cung cấp thông tin để Siêu thị Vietwise liên hệ, hướng dẫn đăng ký và đồng ý với <a href="chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>. *</label></div>
           <button type="submit" class="form-submit" id="submitBtn">
             <svg class="spinner" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
@@ -454,6 +479,13 @@
     function validateField(i){var g=i.closest('.form-group');if(!g)return true;var ok=true;var v=(i.value||'').trim();if(i.required&&!v)ok=false;else if(i.type==='email'&&v)ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/i.test(v);else if(i.type==='tel'&&v)ok=/^(0[0-9]{9}|\+84[0-9]{9})$/.test(v);if(ok){g.classList.remove('has-error');i.classList.remove('error');}else{g.classList.add('has-error');i.classList.add('error');}return ok;}
     regForm.querySelectorAll('input[required],select[required]').forEach(function(i){if(i.type==='checkbox')return;i.addEventListener('blur',function(){validateField(this);});i.addEventListener('change',function(){if(this.classList.contains('error'))validateField(this);});});
 
+    // Khối "Người Bảo Trợ Sinh Kế" - ẩn/hiện mức cam kết theo checkbox
+    var wantSponsor=document.getElementById('wantSponsor'),sponsorCommitGroup=document.getElementById('sponsorCommitGroup'),mucCamKet=document.getElementById('mucCamKet');
+    wantSponsor.addEventListener('change',function(){
+      sponsorCommitGroup.style.display=wantSponsor.checked?'block':'none';
+      if(!wantSponsor.checked){sponsorCommitGroup.classList.remove('has-error');mucCamKet.classList.remove('error');mucCamKet.value='';}
+    });
+
     var WEBHOOK_URL='https://script.google.com/macros/s/AKfycbw8_tkUjJQrxUH2Z-NPxpqCaNmeb8jAHFFJbx_qNR7wQrccbx5Hf9zTBhwHT0T5lgc/exec';
     var GAS_SECRET='3l9GkaY1G055hEGBMzsy40uJjuJpFiQW';
 
@@ -464,11 +496,12 @@
       var ok=true;
       regForm.querySelectorAll('input[required],select[required]').forEach(function(i){if(i.type==='checkbox')return;if(!validateField(i))ok=false;});
       var em=document.getElementById('email');if(em.value.trim()&&!validateField(em))ok=false;
+      if(wantSponsor.checked&&!mucCamKet.value){sponsorCommitGroup.classList.add('has-error');mucCamKet.classList.add('error');ok=false;}else{sponsorCommitGroup.classList.remove('has-error');mucCamKet.classList.remove('error');}
       var agree=document.getElementById('agree');if(!agree.checked){agreeGroup.classList.add('has-error');ok=false;}else{agreeGroup.classList.remove('has-error');}
       if(!ok)return;
       submitBtn.classList.add('loading');submitBtn.disabled=true;
       var q=new URLSearchParams(window.location.search);
-      var payload={event:'lead',secret:GAS_SECRET,fullname:document.getElementById('fullname').value.trim(),phone:document.getElementById('phone').value.trim(),email:document.getElementById('email').value.trim(),province:document.getElementById('province').value,doituong:document.getElementById('doituong').value,note:document.getElementById('note').value.trim(),agree:agree.checked,code:generateCode(),timestamp:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',utm_term:q.get('utm_term')||'',ref:q.get('ref')||'',fbclid:q.get('fbclid')||'',gclid:q.get('gclid')||'',ttclid:q.get('ttclid')||'',msclkid:q.get('msclkid')||''};
+      var payload={event:'lead',secret:GAS_SECRET,fullname:document.getElementById('fullname').value.trim(),phone:document.getElementById('phone').value.trim(),email:document.getElementById('email').value.trim(),province:document.getElementById('province').value,doituong:document.getElementById('doituong').value,note:document.getElementById('note').value.trim(),la_gia_dinh_bao_tro:wantSponsor.checked,muc_cam_ket:wantSponsor.checked?mucCamKet.value:'',agree:agree.checked,code:generateCode(),timestamp:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',utm_term:q.get('utm_term')||'',ref:q.get('ref')||'',fbclid:q.get('fbclid')||'',gclid:q.get('gclid')||'',ttclid:q.get('ttclid')||'',msclkid:q.get('msclkid')||''};
       fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)})
         .then(function(r){submitBtn.classList.remove('loading');if(r.ok){var eid='lead_'+Date.now()+'_'+Math.random().toString(36).substr(2,9);if(typeof fbq!=='undefined')fbq('track','Lead',{content_name:document.title},{eventID:eid});regForm.classList.add('hidden');document.getElementById('formThanks').classList.add('active');document.querySelector('#form .form-title').style.display='none';}else{submitBtn.disabled=false;alert('Gửi đăng ký thất bại. Vui lòng thử lại nhé!');}})
         .catch(function(err){submitBtn.classList.remove('loading');submitBtn.disabled=false;alert('Lỗi kết nối. Vui lòng thử lại nhé!');console.error(err);});
