@@ -372,13 +372,14 @@
               <option value="">-- Chọn tỉnh/thành --</option>
               <option>TP Hồ Chí Minh</option><option>Hà Nội</option><option>Đà Nẵng</option><option>Cần Thơ</option><option>Bình Dương</option><option>Đồng Nai</option><option value="Khác">Tỉnh/thành khác</option>
             </select><div class="form-error">Vui lòng chọn tỉnh/thành</div></div>
-          <div class="form-group"><label for="doituong">Bạn thuộc nhóm đối tượng nào? *</label>
+          <div class="form-group"><label for="doituong">Bạn thuộc nhóm đối tượng nào? <span id="doituongReq">*</span><span id="doituongOptional" style="display:none;font-weight:400;color:var(--text-muted)">(không bắt buộc nếu bạn đăng ký làm Người Bảo Trợ Sinh Kế)</span></label>
             <select id="doituong" name="doituong" required>
               <option value="">-- Chọn nhóm đối tượng --</option>
               <option value="Người khuyết tật">Người khuyết tật</option>
               <option value="Gia đình có con tự kỷ / nuôi trẻ mồ côi">Gia đình có con tự kỷ / nuôi trẻ mồ côi</option>
               <option value="Người thất nghiệp từ 45 tuổi">Người thất nghiệp từ 45 tuổi trở lên</option>
               <option value="Người cao tuổi từ 65 tuổi">Người cao tuổi từ 65 tuổi trở lên</option>
+              <option value="Nhà bảo trợ">Nhà bảo trợ (không thuộc nhóm trên)</option>
               <option value="Khác">Khác</option>
             </select><div class="form-error">Vui lòng chọn nhóm đối tượng</div></div>
           <div class="form-group"><label for="note">Hoàn cảnh / nhu cầu hỗ trợ</label><textarea id="note" name="note" placeholder="Chia sẻ ngắn gọn hoàn cảnh của bạn (không bắt buộc)"></textarea></div>
@@ -481,9 +482,22 @@
 
     // Khối "Người Bảo Trợ Sinh Kế" - ẩn/hiện mức cam kết theo checkbox
     var wantSponsor=document.getElementById('wantSponsor'),sponsorCommitGroup=document.getElementById('sponsorCommitGroup'),mucCamKet=document.getElementById('mucCamKet');
+    var doituong=document.getElementById('doituong'),doituongGroup=doituong.closest('.form-group'),doituongReq=document.getElementById('doituongReq'),doituongOptional=document.getElementById('doituongOptional');
     wantSponsor.addEventListener('change',function(){
       sponsorCommitGroup.style.display=wantSponsor.checked?'block':'none';
       if(!wantSponsor.checked){sponsorCommitGroup.classList.remove('has-error');mucCamKet.classList.remove('error');mucCamKet.value='';}
+      // Đăng ký làm bảo trợ thì "nhóm đối tượng" không còn bắt buộc (tránh chặn submit)
+      if(wantSponsor.checked){
+        doituong.removeAttribute('required');
+        doituongGroup.classList.remove('has-error');
+        doituong.classList.remove('error');
+        doituongReq.style.display='none';
+        doituongOptional.style.display='inline';
+      }else{
+        doituong.setAttribute('required','required');
+        doituongReq.style.display='inline';
+        doituongOptional.style.display='none';
+      }
     });
 
     var WEBHOOK_URL='https://script.google.com/macros/s/AKfycbw8_tkUjJQrxUH2Z-NPxpqCaNmeb8jAHFFJbx_qNR7wQrccbx5Hf9zTBhwHT0T5lgc/exec';
