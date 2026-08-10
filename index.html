@@ -63,7 +63,7 @@
     .hero h1 .hl{color:var(--primary)}
     .hero-desc{font-size:1.15rem;color:var(--text-secondary);margin:1.25rem auto 1.75rem;max-width:640px}
     .hero-cta-row{display:flex;flex-direction:column;align-items:center;gap:1rem}
-    .hero-trust{display:inline-flex;align-items:center;gap:.5rem;color:var(--text-muted);font-size:.95rem}
+    .hero-trust{display:inline-flex;align-items:center;gap:.5rem;color:var(--ink);font-size:1rem;font-weight:700;background:#fff;border:1.5px solid var(--star);border-radius:var(--radius-pill);padding:.55rem 1.2rem;box-shadow:0 4px 14px rgba(245,166,35,.2)}
     .hero-trust svg{color:var(--accent);flex-shrink:0}
     .countdown{display:flex;gap:.6rem;justify-content:center;margin:1.75rem 0 .5rem;flex-wrap:wrap}
     .cd-box{background:#fff;border:1px solid var(--border);border-radius:var(--radius-md);min-width:70px;padding:.65rem .5rem}
@@ -138,13 +138,6 @@
     .form-check a{color:var(--primary)}
     .form-check.has-error label{color:#e53935}
     .hp-field{position:absolute;left:-9999px;opacity:0;pointer-events:none}
-    .sponsor-block{border:2px solid var(--accent);background:var(--accent-soft);border-radius:var(--radius-md);padding:1.15rem 1.25rem;margin-bottom:1.25rem}
-    .sponsor-block-head{display:flex;gap:.65rem;align-items:flex-start}
-    .sponsor-block-head input{width:19px;height:19px;margin-top:.2rem;flex-shrink:0;accent-color:var(--accent)}
-    .sponsor-block-head label{cursor:pointer}
-    .sponsor-block-head strong{display:block;color:var(--ink);font-size:.98rem;margin-bottom:.3rem}
-    .sponsor-block-desc{display:block;color:var(--text-secondary);font-size:.86rem;line-height:1.5}
-    .sponsor-commit{margin:1rem 0 0;padding-top:1rem;border-top:1px solid rgba(20,36,92,.15)}
     .form-submit{width:100%;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--primary);color:#fff;border:none;padding:1rem 1.5rem;border-radius:var(--radius-pill);font-family:inherit;font-weight:700;font-size:1.05rem;cursor:pointer;transition:all var(--transition);box-shadow:0 6px 18px rgba(239,108,31,.28)}
     .form-submit:hover{background:var(--primary-hover);transform:translateY(-2px)}
     .form-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
@@ -177,6 +170,32 @@
     .footer-links a{color:var(--text-secondary);text-decoration:none;font-size:.9rem}
     .footer-links a:hover{color:var(--primary)}
     .footer-copy{color:var(--text-muted);font-size:.82rem}
+
+    /* Cửa hàng di động */
+    .phone-feature-grid{max-width:640px;margin:0 auto}
+    .phone-feature-list{display:flex;flex-direction:column;gap:.9rem}
+    .phone-feature-item{display:flex;gap:.75rem;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:var(--radius-md);padding:1rem 1.25rem;font-size:1rem;box-shadow:var(--shadow-card)}
+    .pf-check{flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:800}
+
+    /* Cỗ máy 4 bước */
+    .steps-4-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;max-width:1000px;margin:0 auto}
+    @media(max-width:860px){.steps-4-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:520px){.steps-4-grid{grid-template-columns:1fr}}
+    .step-4-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius-md);padding:1.5rem 1.15rem;text-align:center;box-shadow:var(--shadow-card)}
+    .step-4-num{width:44px;height:44px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.25rem;font-weight:800;margin:0 auto .85rem}
+    .step-4-card h3{font-size:1rem;font-weight:800;color:var(--ink);margin-bottom:.4rem}
+    .step-4-card p{color:var(--text-secondary);font-size:.88rem;line-height:1.55}
+
+    /* Không cần giỏi công nghệ */
+    .tech-example{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:.9rem}
+    .tech-example-step{background:#fff;border-left:4px solid var(--primary);border-radius:var(--radius-sm);padding:1rem 1.25rem;font-size:1rem;color:var(--text-primary);box-shadow:var(--shadow-card)}
+
+    /* Vì sao miễn phí */
+    .why-free{background:var(--accent-soft);border:1px solid var(--border);border-radius:var(--radius-md);padding:1.5rem 1.5rem;max-width:680px;margin:1.75rem auto 0;text-align:center}
+    .why-free p{color:var(--text-primary);font-size:.96rem;line-height:1.65}
+    .why-free-cta{display:block;margin-top:1.1rem;padding-top:1.1rem;border-top:1px solid rgba(20,36,92,.15)}
+    .why-free-cta a{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent);color:#fff;font-weight:700;font-size:.98rem;padding:.75rem 1.5rem;border-radius:var(--radius-pill);text-decoration:none;transition:all var(--transition)}
+    .why-free-cta a:hover{background:#0e1c48;transform:translateY(-2px)}
 
     /* Sticky CTA */
     .sticky-cta{position:fixed;bottom:0;left:0;right:0;z-index:1000;background:#fff;box-shadow:0 -2px 14px rgba(0,0,0,.1);border-top:3px solid var(--star)}
@@ -275,21 +294,19 @@
     </div>
   </section>
 
-  <!-- LỢI ÍCH -->
+  <!-- LỢI ÍCH — điểm khác biệt, không trùng offer card -->
   <section class="section" id="loi-ich">
     <div class="section-head reveal">
-      <h2 class="section-title">Bạn nhận được <span class="hl">quyền lợi &amp; đào tạo</span></h2>
+      <h2 class="section-title">Bắt đầu mà <span class="hl">không cần vốn hay kinh nghiệm</span></h2>
+      <p class="section-sub">Mô hình được thiết kế đặc biệt cho người yếu thế — rào cản kỹ thuật và tài chính được dỡ bỏ hoàn toàn.</p>
     </div>
     <div class="container">
       <ul class="check-list reveal">
-        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Tặng tài khoản <b>Affiliate chiết khấu lên đến 10%</b>.</span></li>
-        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Sở hữu <b>"Cửa hàng online"</b> kinh doanh tinh gọn ngay tại nhà.</span></li>
-        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Tạo <b>nguồn thu nhập ổn định, bền vững</b> trên nền tảng TMĐT.</span></li>
-        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Khóa học miễn phí: <b>Livestream &amp; Bán hàng</b> thực chiến.</span></li>
-        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Khóa học miễn phí: <b>Quản lý tài chính cá nhân</b>.</span></li>
-        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Khóa học miễn phí: <b>Năng lực AI cơ bản</b> ứng dụng vào kinh doanh.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><b>Không cần vốn, không cần kho bãi</b> — đăng ký miễn phí, kinh doanh ngay tại nhà.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><b>Không cần biết làm content</b> — AI tạo sẵn lịch 30 ngày, tự động đăng lên mạng xã hội của bạn.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><b>Không cần chạy quảng cáo</b> — link cửa hàng riêng của bạn được gắn tự động vào từng bài đăng.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><b>Không phải một mình</b> — đội ngũ Vietwise đồng hành, hướng dẫn từng bước xuyên suốt.</span></li>
       </ul>
-      <p class="sub-note">Các khóa học được cung cấp trên nền tảng web của Viện.</p>
     </div>
   </section>
 
@@ -311,6 +328,66 @@
     </div>
   </section>
 
+  <!-- CỬA HÀNG DI ĐỘNG -->
+  <section class="section warm" id="cua-hang-di-dong">
+    <div class="section-head reveal">
+      <h2 class="section-title">Không chỉ là cửa hàng — đây là <span class="hl">cửa hàng di động của riêng bạn</span></h2>
+      <p class="section-sub">Mở điện thoại lên là thấy cửa hàng của mình. Không cần biết thiết kế, không cần biết code.</p>
+    </div>
+    <div class="phone-feature-grid reveal">
+      <div class="phone-feature-list">
+        <div class="phone-feature-item"><span class="pf-check">✓</span><span>Giao diện <b>cá nhân hoá</b> — tên và câu chuyện của riêng bạn</span></div>
+        <div class="phone-feature-item"><span class="pf-check">✓</span><span><b>Link affiliate riêng</b> — mọi đơn hàng qua link đều tính hoa hồng cho bạn</span></div>
+        <div class="phone-feature-item"><span class="pf-check">✓</span><span><b>Sản phẩm phù hợp</b> — được chọn sẵn theo đúng nhu cầu khách hàng quan tâm đến bạn</span></div>
+        <div class="phone-feature-item"><span class="pf-check">✓</span><span><b>Dễ chia sẻ, dễ bán</b> — chỉ cần gửi link qua Zalo, Facebook</span></div>
+        <div class="phone-feature-item"><span class="pf-check">✓</span><span><b>Theo dõi doanh thu</b> — biết ngay mình bán được bao nhiêu</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CỖ MÁY 4 BƯỚC -->
+  <section class="section" id="co-may-4-buoc">
+    <div class="section-head reveal">
+      <h2 class="section-title">Đội ngũ Vietwise <span class="hl">dựng cửa hàng giúp bạn</span> — từng bước một</h2>
+      <p class="section-sub">Bạn không phải tự mày mò. Cả một quy trình đã có sẵn để dựng "nhân hiệu" cho riêng bạn.</p>
+    </div>
+    <div class="steps-4-grid reveal">
+      <div class="step-4-card">
+        <div class="step-4-num">1</div>
+        <h3>Nghiên cứu &amp; thấu hiểu</h3>
+        <p>Đội ngũ tìm hiểu sâu về hoàn cảnh, nhu cầu và mong muốn của bạn trước khi bắt đầu.</p>
+      </div>
+      <div class="step-4-card">
+        <div class="step-4-num">2</div>
+        <h3>Xây dựng nhân hiệu</h3>
+        <p>Xây câu chuyện truyền cảm hứng của riêng bạn, chọn sản phẩm phù hợp, dựng cửa hàng chuyên nghiệp.</p>
+      </div>
+      <div class="step-4-card">
+        <div class="step-4-num">3</div>
+        <h3>AI viết nội dung</h3>
+        <p><b>Claude AI</b> giúp viết sẵn bài đăng, câu chuyện, hình ảnh cho cửa hàng của bạn.</p>
+      </div>
+      <div class="step-4-card">
+        <div class="step-4-num">4</div>
+        <h3>Đăng bài tự động</h3>
+        <p>Bộ nội dung 30 ngày được lên lịch, <b>tự động đăng lên Facebook</b> của bạn mỗi ngày.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KHÔNG CẦN GIỎI CÔNG NGHỆ -->
+  <section class="section neutral" id="khong-can-gioi-cong-nghe">
+    <div class="section-head reveal">
+      <h2 class="section-title">Bạn <span class="hl">không cần giỏi công nghệ</span></h2>
+      <p class="section-sub">Ví dụ thực tế: một cửa hàng cho người khiếm thị được dựng thế nào.</p>
+    </div>
+    <div class="tech-example reveal">
+      <div class="tech-example-step"><b>Mỗi sáng</b>, Facebook của bạn tự động đăng một câu chuyện ngắn kèm link sản phẩm.</div>
+      <div class="tech-example-step">Bạn chỉ việc <b>trả lời tin nhắn khách hỏi mua</b> — có thể dùng app đọc màn hình nếu cần.</div>
+      <div class="tech-example-step">Khi khách đặt hàng qua link của bạn, <b>hoa hồng vào thẳng tài khoản</b> đã đăng ký.</div>
+    </div>
+  </section>
+
   <!-- CHÀO HÀNG -->
   <section class="section">
     <div class="section-head reveal">
@@ -321,12 +398,20 @@
       <ul class="check-list">
         <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>01 <b>Cửa hàng online CTV V</b> kinh doanh tại nhà.</span></li>
         <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Tài khoản <b>Affiliate chiết khấu đến 10%</b>.</span></li>
-        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>03 <b>khóa học miễn phí</b> (Livestream &amp; bán hàng, tài chính cá nhân, AI cơ bản).</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Có người hỗ trợ, <b>tạo lịch content 30 ngày cá nhân hóa</b> cho từng CTV V.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><b>Đăng bài viết và video tự động</b> lên tài khoản mạng xã hội của CTV V, mỗi bài đăng kèm link Siêu thị Vietwise riêng của người đó.</span></li>
+        <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><b>Nhận hoa hồng trực tiếp</b> vào tài khoản đã đăng ký.</span></li>
         <li><span class="check-tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Được <b>đội ngũ Vietwise đồng hành, hướng dẫn</b> xuyên suốt.</span></li>
       </ul>
       <p class="offer-price-lead">Dành tặng cộng đồng yếu thế - chi phí tham gia:</p>
       <div class="offer-price-new">MIỄN PHÍ</div>
       <a href="#form" class="btn-primary btn-lg">Đăng ký nhận ngay</a>
+    </div>
+    <div class="why-free reveal">
+      <p>💡 <b>Vì sao miễn phí?</b> Chi phí xây cửa hàng, đào tạo và đồng hành được đóng góp từ quỹ cộng đồng, các nhóm CTV và khách hàng Siêu thị Vietwise — không ai phải trả lại gì.</p>
+      <div class="why-free-cta">
+        <a href="bao-tro-sinh-ke.html">✦ Tìm hiểu chương trình Người Bảo Trợ Sinh Kế →</a>
+      </div>
     </div>
   </section>
 
@@ -347,9 +432,10 @@
     <div class="reveal">
       <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Chương trình có mất phí không?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Hoàn toàn miễn phí. Đây là hoạt động hỗ trợ cộng đồng yếu thế, không phát sinh nghĩa vụ tài chính khi đăng ký.</p></div></div>
       <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Ai đủ điều kiện đăng ký?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Người khuyết tật; gia đình có con tự kỷ hoặc đang nuôi trẻ mồ côi; người thất nghiệp từ 45 tuổi trở lên; người cao tuổi từ 65 tuổi trở lên có nhu cầu lao động nhẹ nhàng.</p></div></div>
-      <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Tôi nhận được những gì?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Một cửa hàng online, tài khoản Affiliate chiết khấu đến 10%, và 03 khóa học miễn phí (Livestream &amp; bán hàng, quản lý tài chính cá nhân, năng lực AI cơ bản) trên nền tảng web của Viện.</p></div></div>
+      <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Tôi nhận được những gì?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Một cửa hàng online CTV V, tài khoản Affiliate chiết khấu đến 10%, lịch content 30 ngày cá nhân hóa do AI tạo sẵn, đăng bài tự động lên mạng xã hội của bạn (kèm link riêng), hoa hồng trực tiếp vào tài khoản đã đăng ký, và đội ngũ Vietwise đồng hành xuyên suốt.</p></div></div>
       <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Tôi cần chuẩn bị giấy tờ gì?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Ở bước điền form bạn chưa cần giấy tờ gì. Sau khi liên hệ, nhân viên Vietwise sẽ hướng dẫn hồ sơ cụ thể (giấy tờ tùy thân và giấy tờ chứng minh thuộc nhóm đối tượng).</p></div></div>
       <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Đăng ký ở đâu và số lượng có hạn không?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Bạn đăng ký ngay tại form bên dưới, hoặc qua website chính thức và fanpage của Vietwise. Chương trình nhân dịp sinh nhật 1 tuổi (08.08.2026) với số lượng giới hạn 888 suất.</p></div></div>
+      <div class="accordion"><button class="accordion-head" type="button" aria-expanded="false"><span>Tôi không rành công nghệ, có làm được không?</span><svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><p>Được. Đội ngũ Vietwise dựng cửa hàng và soạn sẵn nội dung 30 ngày cho bạn — nội dung tự động đăng lên Facebook mỗi ngày. Bạn chỉ cần trả lời tin nhắn khi có khách hỏi mua.</p></div></div>
     </div>
   </section>
 
@@ -372,36 +458,16 @@
               <option value="">-- Chọn tỉnh/thành --</option>
               <option>TP Hồ Chí Minh</option><option>Hà Nội</option><option>Đà Nẵng</option><option>Cần Thơ</option><option>Bình Dương</option><option>Đồng Nai</option><option value="Khác">Tỉnh/thành khác</option>
             </select><div class="form-error">Vui lòng chọn tỉnh/thành</div></div>
-          <div class="form-group"><label for="doituong">Bạn thuộc nhóm đối tượng nào? <span id="doituongReq">*</span><span id="doituongOptional" style="display:none;font-weight:400;color:var(--text-muted)">(không bắt buộc nếu bạn đăng ký làm Người Bảo Trợ Sinh Kế)</span></label>
+          <div class="form-group"><label for="doituong">Bạn thuộc nhóm đối tượng nào? *</label>
             <select id="doituong" name="doituong" required>
               <option value="">-- Chọn nhóm đối tượng --</option>
               <option value="Người khuyết tật">Người khuyết tật</option>
               <option value="Gia đình có con tự kỷ / nuôi trẻ mồ côi">Gia đình có con tự kỷ / nuôi trẻ mồ côi</option>
               <option value="Người thất nghiệp từ 45 tuổi">Người thất nghiệp từ 45 tuổi trở lên</option>
               <option value="Người cao tuổi từ 65 tuổi">Người cao tuổi từ 65 tuổi trở lên</option>
-              <option value="Nhà bảo trợ">Nhà bảo trợ (không thuộc nhóm trên)</option>
               <option value="Khác">Khác</option>
             </select><div class="form-error">Vui lòng chọn nhóm đối tượng</div></div>
           <div class="form-group"><label for="note">Hoàn cảnh / nhu cầu hỗ trợ</label><textarea id="note" name="note" placeholder="Chia sẻ ngắn gọn hoàn cảnh của bạn (không bắt buộc)"></textarea></div>
-
-          <div class="sponsor-block">
-            <div class="sponsor-block-head">
-              <input type="checkbox" id="wantSponsor" name="wantSponsor">
-              <label for="wantSponsor">
-                <strong>Tôi/gia đình tôi sẵn sàng trở thành Người Bảo Trợ Sinh Kế</strong>
-                <span class="sponsor-block-desc">Cam kết dịch chuyển ngân sách tiêu dùng hàng tháng qua Vietwise - nhận học bổng khóa "Làm Bố Mẹ Thời AI 5.0" và đồng hành cùng một người khuyết tật cụ thể đang khởi nghiệp cùng Vietwise.</span>
-              </label>
-            </div>
-            <div class="form-group sponsor-commit" id="sponsorCommitGroup" style="display:none">
-              <label for="mucCamKet">Mức cam kết hàng tháng *</label>
-              <select id="mucCamKet" name="mucCamKet">
-                <option value="">-- Chọn mức cam kết --</option>
-                <option value="2500000">2.500.000 đ/tháng</option>
-                <option value="5000000">5.000.000 đ/tháng</option>
-              </select>
-              <div class="form-error">Vui lòng chọn mức cam kết</div>
-            </div>
-          </div>
 
           <div class="form-check" id="agreeGroup"><input type="checkbox" id="agree" name="agree" required><label for="agree">Tôi đồng ý cung cấp thông tin để Siêu thị Vietwise liên hệ, hướng dẫn đăng ký và đồng ý với <a href="chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>. *</label></div>
           <button type="submit" class="form-submit" id="submitBtn">
@@ -480,26 +546,6 @@
     function validateField(i){var g=i.closest('.form-group');if(!g)return true;var ok=true;var v=(i.value||'').trim();if(i.required&&!v)ok=false;else if(i.type==='email'&&v)ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/i.test(v);else if(i.type==='tel'&&v)ok=/^(0[0-9]{9}|\+84[0-9]{9})$/.test(v);if(ok){g.classList.remove('has-error');i.classList.remove('error');}else{g.classList.add('has-error');i.classList.add('error');}return ok;}
     regForm.querySelectorAll('input[required],select[required]').forEach(function(i){if(i.type==='checkbox')return;i.addEventListener('blur',function(){validateField(this);});i.addEventListener('change',function(){if(this.classList.contains('error'))validateField(this);});});
 
-    // Khối "Người Bảo Trợ Sinh Kế" - ẩn/hiện mức cam kết theo checkbox
-    var wantSponsor=document.getElementById('wantSponsor'),sponsorCommitGroup=document.getElementById('sponsorCommitGroup'),mucCamKet=document.getElementById('mucCamKet');
-    var doituong=document.getElementById('doituong'),doituongGroup=doituong.closest('.form-group'),doituongReq=document.getElementById('doituongReq'),doituongOptional=document.getElementById('doituongOptional');
-    wantSponsor.addEventListener('change',function(){
-      sponsorCommitGroup.style.display=wantSponsor.checked?'block':'none';
-      if(!wantSponsor.checked){sponsorCommitGroup.classList.remove('has-error');mucCamKet.classList.remove('error');mucCamKet.value='';}
-      // Đăng ký làm bảo trợ thì "nhóm đối tượng" không còn bắt buộc (tránh chặn submit)
-      if(wantSponsor.checked){
-        doituong.removeAttribute('required');
-        doituongGroup.classList.remove('has-error');
-        doituong.classList.remove('error');
-        doituongReq.style.display='none';
-        doituongOptional.style.display='inline';
-      }else{
-        doituong.setAttribute('required','required');
-        doituongReq.style.display='inline';
-        doituongOptional.style.display='none';
-      }
-    });
-
     var WEBHOOK_URL='https://script.google.com/macros/s/AKfycbw8_tkUjJQrxUH2Z-NPxpqCaNmeb8jAHFFJbx_qNR7wQrccbx5Hf9zTBhwHT0T5lgc/exec';
     var GAS_SECRET='3l9GkaY1G055hEGBMzsy40uJjuJpFiQW';
 
@@ -510,12 +556,11 @@
       var ok=true;
       regForm.querySelectorAll('input[required],select[required]').forEach(function(i){if(i.type==='checkbox')return;if(!validateField(i))ok=false;});
       var em=document.getElementById('email');if(em.value.trim()&&!validateField(em))ok=false;
-      if(wantSponsor.checked&&!mucCamKet.value){sponsorCommitGroup.classList.add('has-error');mucCamKet.classList.add('error');ok=false;}else{sponsorCommitGroup.classList.remove('has-error');mucCamKet.classList.remove('error');}
       var agree=document.getElementById('agree');if(!agree.checked){agreeGroup.classList.add('has-error');ok=false;}else{agreeGroup.classList.remove('has-error');}
       if(!ok)return;
       submitBtn.classList.add('loading');submitBtn.disabled=true;
       var q=new URLSearchParams(window.location.search);
-      var payload={event:'lead',secret:GAS_SECRET,fullname:document.getElementById('fullname').value.trim(),phone:document.getElementById('phone').value.trim(),email:document.getElementById('email').value.trim(),province:document.getElementById('province').value,doituong:document.getElementById('doituong').value,note:document.getElementById('note').value.trim(),la_gia_dinh_bao_tro:wantSponsor.checked,muc_cam_ket:wantSponsor.checked?mucCamKet.value:'',agree:agree.checked,code:generateCode(),timestamp:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',utm_term:q.get('utm_term')||'',ref:q.get('ref')||'',fbclid:q.get('fbclid')||'',gclid:q.get('gclid')||'',ttclid:q.get('ttclid')||'',msclkid:q.get('msclkid')||''};
+      var payload={event:'lead',form_type:'yeuthe',secret:GAS_SECRET,fullname:document.getElementById('fullname').value.trim(),phone:document.getElementById('phone').value.trim(),email:document.getElementById('email').value.trim(),province:document.getElementById('province').value,doituong:document.getElementById('doituong').value,note:document.getElementById('note').value.trim(),agree:agree.checked,code:generateCode(),timestamp:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',utm_term:q.get('utm_term')||'',ref:q.get('ref')||'',fbclid:q.get('fbclid')||'',gclid:q.get('gclid')||'',ttclid:q.get('ttclid')||'',msclkid:q.get('msclkid')||''};
       fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)})
         .then(function(r){submitBtn.classList.remove('loading');if(r.ok){var eid='lead_'+Date.now()+'_'+Math.random().toString(36).substr(2,9);if(typeof fbq!=='undefined')fbq('track','Lead',{content_name:document.title},{eventID:eid});regForm.classList.add('hidden');document.getElementById('formThanks').classList.add('active');document.querySelector('#form .form-title').style.display='none';}else{submitBtn.disabled=false;alert('Gửi đăng ký thất bại. Vui lòng thử lại nhé!');}})
         .catch(function(err){submitBtn.classList.remove('loading');submitBtn.disabled=false;alert('Lỗi kết nối. Vui lòng thử lại nhé!');console.error(err);});
